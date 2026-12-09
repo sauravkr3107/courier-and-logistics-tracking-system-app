@@ -473,10 +473,3 @@ src/main/java/com/courier/logistics
 7. Deliver the shipment and verify that the agent becomes available again.
 
 ---
-
-## 13. Notes
-
-- No frontend is included.
-- No deployment configuration is included.
-- No GitHub push is performed.
-- Only the entities and APIs listed in the requirement are implemented.
